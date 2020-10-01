@@ -1,4 +1,4 @@
-Download i386-arm at https://raw.githubusercontent.com/RudraSwat/i386-arm/master/i386-arm and run:
+Download i386-arm at https://raw.githubusercontent.com/RudraSwat/i386-arm/master/i386-arm and run in the terminal:
 
 ```
 chmod +x <FULL_PATH_TO_DOWNLOADED_FILE>
